@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container{
+            width:100vw;
+            height:100vh;
+            background-color: #66b1c0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card{
+            width: 400px;
+            height:700px;
+            background-color:white;
+            border-radius: 10px;
+            display:flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+
+        }
+        .card img{
+            width: 100%;
+            height: 30%;
+        border-radius: 10px;
+            gap:5px;
+        }
+        .box{
+            height:15%;
+            display:grid;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            gap:1rem;
+            grid-template-columns: repeat(3,1fr);
+        }
+        .paris{
+            border-radius: none;
+            height: 5px;
+        }
+        #newbox{
+            display:flex;
+        justify-content: center;
+            width:70%;
+            height:30%;
+        }
+        #button{
+            background-color: rgb(219, 219, 226);
+            width:300px;
+            height:20%;
+        
+        }
+        a:hover{
+            text-decoration-line: none;
+        }
+</style>
+<body>
+ <div class="container">
+    <div class="card">
+        <img src="beach.webp">
+    <h1>Featured Destination</h1>
+    <div class="box">
+    <div class="item"paris>
+        <img src="paris.webp">
+        <p>Eiffel France</p>
+    </div>
+<div class="item"place>
+        <img src="place.jpg">
+        <p>Rome Italy</p>
+    </div>
+    <div class="item"sea>
+        <img src="sea.jpg">
+        <p>Canada Rockies</p>
+    </div>
+    </div>
+    <div id="newbox">
+    <div class="leftbox">
+        <h2>Book Your Trip</h2>
+        <input type="text" placeholder="Destination"><br><br>
+        <input type="date" placeholder="Date"><br><br>
+        <button id="button"><a href="#">Book Now</a></button>
+    </div> 
+    <div class="rightbox"></div>  
+    </div>
+ </div>  
+ </div> 
+</body>
+</html>
